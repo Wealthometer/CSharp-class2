@@ -1,0 +1,7 @@
+C:\Users\USER\Documents\MyProject\MyProject\bin\Debug\MyProject.exe.config
+C:\Users\USER\Documents\MyProject\MyProject\bin\Debug\MyProject.exe
+C:\Users\USER\Documents\MyProject\MyProject\bin\Debug\MyProject.pdb
+C:\Users\USER\Documents\MyProject\MyProject\obj\Debug\MyProject.csproj.AssemblyReference.cache
+C:\Users\USER\Documents\MyProject\MyProject\obj\Debug\MyProject.csproj.CoreCompileInputs.cache
+C:\Users\USER\Documents\MyProject\MyProject\obj\Debug\MyProject.exe
+C:\Users\USER\Documents\MyProject\MyProject\obj\Debug\MyProject.pdb
